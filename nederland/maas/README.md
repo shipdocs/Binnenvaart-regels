@@ -51,8 +51,8 @@ In bepaalde omstandigheden kan peilafgifte worden vereist bij hoge waterstand.
 
 ## Officiële Bron
 
-- **BWBID:** BWBR0030034
-- **Wetten.overheid.nl:** https://wetten.overheid.nl/BWBR0030034
+- **BWBID:** BWBR0006618
+- **Wetten.overheid.nl:** https://wetten.overheid.nl/BWBR0006618
 - **ILENT:** https://www.ilent.nl
 
 ## Sancties

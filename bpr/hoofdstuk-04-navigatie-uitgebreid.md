@@ -406,7 +406,7 @@ Tussen zonsondergang en zonsopgang, en bij slecht zicht (< 200 m).
 ## BRONNEN
 
 - **BPR Tekst:** Beschikbaar via wetten.overheid.nl
-- **Officiële link:** https://wetten.overheid.nl/BWBR0021768
+- **Officiële link:** https://wetten.overheid.nl/BWBR0003628
 - **ILENT:** https://www.ilent.nl/onderwerpen/scheepvaart-algemeen/binnenvaart
 - **Binnenvaart Kennis:** https://www.binnenvaartkennis.nl
 

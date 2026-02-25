@@ -1,0 +1,21 @@
+id	jurisdictie	naam	afkorting	bron_url	local_path	format	volledigheid	versie_datum	opmerking
+NL-1A	Nederland	Binnenvaartpolitiereglement	BPR	https://wetten.overheid.nl/BWBR0003628	bpr/volledig-bpr.md	md	volledig	onbekend	Lokale volledige markdown aanwezig
+NL-1B	Rijn/CCNR	Rijnvaartpolitiereglement	RPR	https://www.ccr-zkr.org/120601	rpr/rpr-volledig.md	md	volledig	onbekend	Lokale volledige markdown aanwezig
+NL-1C	Nederland	Scheepvaartreglement Westerschelde	SRW	https://wetten.overheid.nl/BWBR0005393	nederland/westerschelde/SRW.html	html	volledig	2026-02-25	Volledige HTML brontekst gedownload van wetten.overheid.nl
+NL-1D	Nederland	Scheepvaartreglement Gemeenschappelijke Maas	SRM	https://wetten.overheid.nl/BWBR0006618	nederland/maas/SRM.html	html	volledig	onbekend	HTML brontekst aanwezig
+NL-1E	Nederland	Scheepvaartreglement Eemsmonding	SRE	https://wetten.overheid.nl/BWBR0023613	nederland/maas/nederland/eemsmonding/SRE.html	html	volledig	onbekend	HTML brontekst aanwezig
+NL-1F	Nederland	Scheepvaartreglement Kanaal Gent-Terneuzen	SRKGT	https://wetten.overheid.nl/BWBR0005315	nederland/gent-terneuzen/SRKGT.html	html	volledig	2026-02-25	Volledige HTML brontekst gedownload van wetten.overheid.nl
+NL-1G	Nederland	Scheepvaartverkeerswet	SVW	https://wetten.overheid.nl/BWBR0004364	nederland/maas/nederland/scheepvaartverkeerswet/Scheepvaartverkeerswet.html	html	volledig	onbekend	HTML brontekst aanwezig
+NL-1H	Nederland	Regeling communicatie en afmetingen rijksbinnenwateren	Rcar	https://wetten.overheid.nl/BWBR0031274	nederland/maas/nederland/communicatie/Regeling_communicatie.html	html	volledig	onbekend	HTML brontekst aanwezig
+NL-1I	Nederland	Binnenvaartwet	Bvw	https://wetten.overheid.nl/BWBR0023009	wetten/origineel/Binnenvaartwet.html	html	volledig	2026-02-25	Volledige HTML brontekst gedownload van wetten.overheid.nl
+NL-1J	Nederland	Binnenvaartbesluit	Bvb	https://wetten.overheid.nl/BWBR0025631	wetten/origineel/Binnenvaartbesluit.html	html	volledig	2026-02-25	Volledige HTML brontekst gedownload van wetten.overheid.nl
+NL-1K	Nederland	Binnenvaartregeling	Bvr	https://wetten.overheid.nl/BWBR0025958	nederland/maas/nederland/communicatie/Binnenvaartregeling.html	html	volledig	onbekend	HTML brontekst aanwezig
+NL-1L	Nederland	Handboek radiocommunicatie binnenvaart	HRB	https://www.ccr-zkr.org/13020500-nl.html	nederland/radiocommunicatie/origineel/rp41nl_pg_062017.pdf	pdf	volledig	2025-02	Officieel CCR handboek gedownload (algemeen + regionaal NL in map origineel)
+INT-ADN	UNECE/CCNR	ADN (gevaarlijke stoffen)	ADN	https://unece.org/transport/dangerous-goods/adn-2025	adn/adn-volledig.md	md	volledig	onbekend	Lokale markdown aanwezig
+INT-CDNI	Rijn/CCNR	CDNI	CDNI	https://www.ccr-zkr.org/cdni	verdragen/CDNI.md	md	volledig	onbekend	Lokale markdown aanwezig
+INT-CLNI	Rijn/CCNR	CLNI	CLNI	https://www.ccr-zkr.org/clni	verdragen/CLNI.md	md	volledig	onbekend	Lokale markdown aanwezig
+INT-CMNI	Rijn/CCNR	CMNI	CMNI	https://www.ccr-zkr.org/cmni	verdragen/CMNI.md	md	volledig	onbekend	Lokale markdown aanwezig
+BE-2A	Belgie/Vlaanderen	Politiereglement Binnenwateren	APB	https://www.ejustice.just.fgov.be/	belgie/APB.md	md	volledig	onbekend	Lokale markdown aanwezig
+EU-6A	Europa/CESNI	ES-TRIN	ES-TRIN	https://www.cesni.eu/wp-content/uploads/2024/11/ES_TRIN_2025_signed_en.pdf	europa/es-trin/ES_TRIN_2025_signed_en.pdf	pdf	volledig	2025	Officiele CESNI ondertekende PDF
+EU-6B	Europa/CESNI	ES-QIN	ES-QIN	https://www.cesni.eu/wp-content/uploads/2025/03/ES-QIN_2024_signed_en.pdf	europa/es-qin/ES-QIN_2024_signed_en.pdf	pdf	volledig	2024	Officiele CESNI ondertekende PDF
+EU-6C	Europa/CESNI	ES-RIS	ES-RIS	https://www.cesni.eu/wp-content/uploads/2024/11/ES-RIS25_signed_en.pdf	europa/es-ris/ES-RIS25_signed_en.pdf	pdf	volledig	2025	Officiele CESNI ondertekende PDF

@@ -91,14 +91,14 @@ De wet is van toepassing op:
 
 ## Officiële Bron
 
-- **BWBID:** BWBR0005487
-- **Wetten.overheid.nl:** https://wetten.overheid.nl/BWBR0005487
+- **BWBID:** BWBR0004364
+- **Wetten.overheid.nl:** https://wetten.overheid.nl/BWBR0004364
 - **Uitvoering:** BPR, RPR en andere reglementen
 
 ## Gerelateerde Wetgeving
 
-- Binnenvaartwet (BWBR0027465)
-- Binnenvaartbesluit (BWBR0037538)
+- Binnenvaartwet (BWBR0023009)
+- Binnenvaartbesluit (BWBR0025631)
 - Scheepvaartverkeerswet (deze wet)
 - Watersportwet (recreatietochten)
 
