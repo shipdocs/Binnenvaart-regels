@@ -126,6 +126,15 @@ c. Havendiensten.
 
 ---
 
-**Bron:** Rheinpolizeireglement (RPR)  
-**CCNR:** https://www.ccr-zkr.org  
-**Laatste update:** 2024
+## Uitgebreide Documentatie
+
+Voor gedetailleerde informatie met praktijkvoorbeelden, zie:
+
+- [Hoofdstuk 4 - Verkeersregels (Uitgebreid)](hoofdstuk-04-verkeersregels-uitgebreid.md) - Complete verkeersregels met scenario's en Q&A
+- [Hoofdstuk 5 - Sluizen en Bruggen (Uitgebreid)](hoofdstuk-05-sluizen-bruggen-uitgebreid.md) - Sluis- en brugprocedures met voorbeelden
+- [Hoofdstuk 6 - Gevaarlijke Stoffen (Uitgebreid)](hoofdstuk-06-gevaarlijke-stoffen-uitgebreid.md) - ADN regels op de Rijn met praktijkvoorbeelden
+- [Volledige RPR tekst](rpr-volledig.md) - Alle artikelen van het RPR
+
+**Bron:** Rheinpolizeireglement (RPR)
+**CCNR:** https://www.ccr-zkr.org
+**Laatste update:** 2025
