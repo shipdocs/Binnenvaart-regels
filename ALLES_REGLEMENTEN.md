@@ -4,17 +4,17 @@
 
 | # | Reglement | BWBR | Officiële Link |
 |---|-----------|------|----------------|
-| 1a | Binnenvaartpolitiereglement (BPR) | BWBR0021768 | https://wetten.overheid.nl/BWBR0021768 |
+| 1a | Binnenvaartpolitiereglement (BPR) | BWBR0003628 | https://wetten.overheid.nl/BWBR0003628 |
 | 1b | Rijnvaartpolitiereglement (RPR) | - | https://www.ccr-zkr.org/120601 |
-| 1c | Scheepvaartreglement Westerschelde | - | [nederland/westerschelde/README.md](nederland/westerschelde/README.md) ✅ |
-| 1d | Scheepvaartreglement Gemeenschappelijke Maas | BWBR0030034 | https://wetten.overheid.nl/BWBR0030034 |
+| 1c | Scheepvaartreglement Westerschelde | BWBR0005393 | https://wetten.overheid.nl/BWBR0005393 |
+| 1d | Scheepvaartreglement Gemeenschappelijke Maas | BWBR0006618 | https://wetten.overheid.nl/BWBR0006618 |
 | 1e | Scheepvaartreglement Eemsmonding | BWBR0023613 | https://wetten.overheid.nl/BWBR0023613 |
-| 1f | Scheepvaartreglement Kanaal Gent-Terneuzen | - | [nederland/gent-terneuzen/README.md](nederland/gent-terneuzen/README.md) ✅ |
-| 1g | Scheepvaartverkeerswet | BWBR0005487 | https://wetten.overheid.nl/BWBR0005487 |
+| 1f | Scheepvaartreglement Kanaal Gent-Terneuzen | BWBR0005315 | https://wetten.overheid.nl/BWBR0005315 |
+| 1g | Scheepvaartverkeerswet | BWBR0004364 | https://wetten.overheid.nl/BWBR0004364 |
 | 1h | Regeling communicatie en afmetingen rijksbinnenwateren | BWBR0031274 | https://wetten.overheid.nl/BWBR0031274 |
-| 1i | Binnenvaartwet | BWBR0027465 | https://wetten.overheid.nl/BWBR0027465 |
-| 1j | Binnenvaartbesluit | BWBR0037538 | https://wetten.overheid.nl/BWBR0037538 |
-| 1k | Binnenvaartregeling | BWBR0037539 | https://wetten.overheid.nl/BWBR0037539 |
+| 1i | Binnenvaartwet | BWBR0023009 | https://wetten.overheid.nl/BWBR0023009 |
+| 1j | Binnenvaartbesluit | BWBR0025631 | https://wetten.overheid.nl/BWBR0025631 |
+| 1k | Binnenvaartregeling | BWBR0025958 | https://wetten.overheid.nl/BWBR0025958 |
 | 1l | Handboek radiocommunicatie binnenvaart | - | https://www.ilent.nl/documenten |
 
 ## Belgische/Vlaamse Regelgeving

@@ -245,8 +245,8 @@ Deze regeling is van toepassing op:
 
 ## Officiële Bron
 
-- **BWBID:** BWBR0037539
-- **Wetten.overheid.nl:** https://wetten.overheid.nl/BWBR0037539
+- **BWBID:** BWBR0025958
+- **Wetten.overheid.nl:** https://wetten.overheid.nl/BWBR0025958
 - **Uitvoering:** ILT, ILENT
 
 ## Gerelateerde Regelingen

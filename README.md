@@ -68,16 +68,16 @@ Repository met Nederlandse en internationale binnenvaart regelgeving voor AI ind
 |---|-----------|--------|------|
 | 1a | BPR - Binnenvaartpolitiereglement | ✅ | [bpr/](bpr/) |
 | 1b | RPR - Rijnvaartpolitiereglement | ✅ | [rpr/](rpr/) |
-| 1c | Scheepvaartreglement Westerschelde | ✅ | [wetten/LINKS.md](wetten/LINKS.md) |
+| 1c | Scheepvaartreglement Westerschelde | ✅ | [nederland/westerschelde/](nederland/westerschelde/) |
 | 1d | Scheepvaartreglement Maas | ✅ | [nederland/maas/](nederland/maas/) |
 | 1e | Scheepvaartreglement Eemsmonding | ✅ | [nederland/eemsmonding/](nederland/eemsmonding/) |
-| 1f | Kanaal Gent-Terneuzen | ✅ | [wetten/LINKS.md](wetten/LINKS.md) |
+| 1f | Kanaal Gent-Terneuzen | ✅ | [nederland/gent-terneuzen/](nederland/gent-terneuzen/) |
 | 1g | Scheepvaartverkeerswet | ✅ | [nederland/scheepvaartverkeerswet/](nederland/scheepvaartverkeerswet/) |
-| 1h | Regeling communicatie rijksbinnenwateren | 🔄 | [nederland/communicatie/](nederland/communicatie/) |
+| 1h | Regeling communicatie rijksbinnenwateren | ✅ | [nederland/communicatie/](nederland/communicatie/) |
 | 1i | Binnenvaartwet | ✅ | [wetten/origineel/](wetten/origineel/) |
-| 1j | Binnenvaartbesluit | ✅ | [wetten/LINKS.md](wetten/LINKS.md) |
-| 1k | Binnenvaartregeling | 🔄 | [nederland/communicatie/](nederland/communicatie/) |
-| 1l | Handboek radiocommunicatie | 🔄 | [nederland/radiocommunicatie/](nederland/radiocommunicatie/) |
+| 1j | Binnenvaartbesluit | ✅ | [wetten/origineel/](wetten/origineel/) |
+| 1k | Binnenvaartregeling | ✅ | [nederland/communicatie/](nederland/communicatie/) |
+| 1l | Handboek radiocommunicatie | ✅ | [nederland/radiocommunicatie/](nederland/radiocommunicatie/) |
 
 ## 🇧🇪 Belgische/Vlaamse Regelgeving
 
@@ -164,6 +164,31 @@ Lees de **[Dify Setup Gids](docs/DIFY_SETUP.md)** voor een complete stap-voor-st
 
 ---
 
+## Doorzoekbare wetgeving (lokaal)
+
+Deze repo bevat nu een vaste workflow om op volledige teksten te sturen in plaats van aftreksels.
+
+- Catalogus: `catalog/regelingen.tsv`
+- Lockfile build (integriteit + optioneel URL-check): `scripts/build-sources-lock.sh`
+- Gap rapport: `scripts/report-gaps.sh`
+- Foutpagina-capture check: `scripts/report-invalid-captures.sh`
+- Zoekfunctie over alle `md/html/txt`: `scripts/search.sh "zoekterm"`
+- PDF extractie naar tekst (alleen geldige PDF): `scripts/extract-pdfs.sh`
+- Runbook: [docs/BRONNEN_RUNBOOK.md](docs/BRONNEN_RUNBOOK.md)
+
+Voorbeeld:
+
+```bash
+scripts/check-completeness.sh
+scripts/build-sources-lock.sh
+scripts/report-gaps.sh
+scripts/search.sh "artikel 1.06"
+```
+
+Opmerking: sommige bestanden met `.pdf` extensie in deze repo blijken geen echte PDF te zijn. Het extract-script slaat die automatisch over.
+
+---
+
 ## Gebruik
 
 Voor AI applicaties via:
@@ -182,4 +207,4 @@ Pull requests welcome voor:
 ---
 
 *Voor binnenvaart professionals en AI-toepassingen*
-*Laatst bijgewerkt: 2025*
+*Laatst bijgewerkt: 2026*
